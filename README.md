@@ -30,6 +30,7 @@ The script will display the list and its length after each operation:
 [111, 7, 2, 1, 4]
 6
 [222, 111, 7, 2, 1, 4]
+7
 [222, 333, 111, 7, 2, 1, 4]
 ```
 
